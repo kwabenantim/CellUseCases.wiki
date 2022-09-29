@@ -1,6 +1,6 @@
 [TestBasicMesh.hpp](https://github.com/kwabenantim/CellUseCases/blob/main/test/basic/TestMeshBasic.hpp)
 
-Type: off-lattice, cell-centre, vertex-model, voronoi-tessellation, 2D, monolayer, mesh
+Type: off-lattice, cell-polygons, vertex-model, voronoi-tessellation, 2D, monolayer, mesh
 
 ### C++
 ```C++
