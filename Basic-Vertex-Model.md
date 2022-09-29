@@ -1,5 +1,3 @@
-## Basic Vertex Model
-
 [TestBasicMesh.hpp](https://github.com/kwabenantim/CellUseCases/blob/main/test/basic/TestMeshBasic.hpp)
 
 Type: off-lattice, cell-centre, vertex-model, voronoi-tessellation, 2D, monolayer, mesh
