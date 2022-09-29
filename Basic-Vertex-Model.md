@@ -56,14 +56,14 @@ public:
 ### Python
 ```Python
 
-from chaste.cell import CellsGenerator
-from chaste.cell import TransitCellProliferativeType
-from chaste.cell import UniformCellCycleModel
-from chaste.cell import HoneycombMeshGenerator
-from chaste.cell import OffLatticeSimulation
-from chaste.cell import MeshBasedCellPopulation
-from chaste.cell import GeneralisedLinearSpringForce
-from chaste.cell import VoronoiDataWriter
+from chaste.mesh import HoneycombMeshGenerator
+from chaste.cell_based import CellsGenerator
+from chaste.cell_based import TransitCellProliferativeType
+from chaste.cell_based import UniformCellCycleModel
+from chaste.cell_based import OffLatticeSimulation
+from chaste.cell_based import MeshBasedCellPopulation
+from chaste.cell_based import GeneralisedLinearSpringForce
+from chaste.cell_based import VoronoiDataWriter
 
 import petsc4py
 
