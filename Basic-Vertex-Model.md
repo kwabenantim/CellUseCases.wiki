@@ -2,7 +2,7 @@
 
 Type: off-lattice, vertex-model, cell-polygons, voronoi-tessellation, 2D, monolayer, mesh
 
-### C++
+## C++
 ```C++
 #include <cxxtest/TestSuite.h>
 #include "AbstractCellBasedTestSuite.hpp"
@@ -53,7 +53,7 @@ public:
 };
 ```
 
-### Python
+## Python
 ```Python
 
 from chaste.mesh import HoneycombMeshGenerator
