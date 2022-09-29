@@ -55,7 +55,6 @@ public:
 
 ### Python
 ```Python
-import unittest
 
 from chaste.cell import CellsGenerator
 from chaste.cell import TransitCellProliferativeType
@@ -91,6 +90,6 @@ simulator.AddForce(GeneralisedLinearSpringForce2D)
 
 simulator.Solve();
 
-assertEqual(cell_population.GetNumRealCells(), 8)
-assertAlmostEqual(SimulationTime.GetTime(), 10.0, 10)
+assert cell_population.GetNumRealCells() == 8
+assert round(SimulationTime.GetTime() - 10.0, 10) == 0
 ```
