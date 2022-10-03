@@ -1,10 +1,11 @@
+## Summary
 [TestBasicMesh.hpp](https://github.com/kwabenantim/CellUseCases/blob/main/test/basic/TestMeshBasic.hpp)
 
 | Item            | Setting |
 | --------------- | ----------- |
 | Model type      | Vertex Model |
-| On/Off Lattice  | Off-Lattice |
 | Centre/Polygons | Polygons |
+| Lattice         | Off-Lattice |
 | Dimensions      | 2D |
 | Layers          | Monolayer |
 | Proliferation   | Transit type |
@@ -13,7 +14,7 @@
 | Force           | Generalised linear spring |
 | Other           | Voronoi Tessellation |
 
-## C++
+## C++ code
 ```C++
 #include <cxxtest/TestSuite.h>
 #include "AbstractCellBasedTestSuite.hpp"
@@ -64,7 +65,7 @@ public:
 };
 ```
 
-## Python
+## Python pseudocode
 ```Python
 
 from chaste.mesh import HoneycombMeshGenerator
