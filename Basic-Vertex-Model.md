@@ -100,7 +100,7 @@ simulator.SetSamplingTimestepMultiple(12)
 GeneralisedLinearSpringForce2D = GeneralisedLinearSpringForce(2)
 simulator.AddForce(GeneralisedLinearSpringForce2D)
 
-simulator.Solve();
+simulator.Solve()
 
 assert cell_population.GetNumRealCells() == 8
 assert round(SimulationTime.GetTime() - 10.0, 10) == 0
