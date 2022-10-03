@@ -1,6 +1,17 @@
 [TestBasicMesh.hpp](https://github.com/kwabenantim/CellUseCases/blob/main/test/basic/TestMeshBasic.hpp)
 
-Type: off-lattice, vertex-model, cell-polygons, voronoi-tessellation, 2D, monolayer, mesh
+| Item            | Setting |
+| --------------- | ----------- |
+| Model type      | Vertex Model |
+| On/Off Lattice  | Off-Lattice |
+| Centre/Polygons | Polygons |
+| Dimensions      | 2D |
+| Layers          | Monolayer |
+| Proliferation   | Transit type |
+| Mesh            | Honeycomb |
+| Cell cycle      | Uniform random |
+| Force           | Generalised linear spring |
+| Other           | Voronoi Tessellation |
 
 ## C++
 ```C++
