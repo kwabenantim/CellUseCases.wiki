@@ -69,13 +69,16 @@ public:
 ```Python
 
 from chaste.mesh import HoneycombMeshGenerator
-from chaste.cell_based import CellsGenerator
-from chaste.cell_based import TransitCellProliferativeType
-from chaste.cell_based import UniformCellCycleModel
-from chaste.cell_based import OffLatticeSimulation
-from chaste.cell_based import MeshBasedCellPopulation
-from chaste.cell_based import GeneralisedLinearSpringForce
-from chaste.cell_based import VoronoiDataWriter
+
+from chaste.cell_based import (
+    CellsGenerator,
+    GeneralisedLinearSpringForce,
+    MeshBasedCellPopulation,
+    OffLatticeSimulation,
+    TransitCellProliferativeType,
+    UniformCellCycleModel,
+    VoronoiDataWriter
+)
 
 import petsc4py
 
