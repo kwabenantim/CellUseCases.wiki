@@ -89,7 +89,7 @@ Define a boundary
 ```c++
 #include "SphereGeometryBoundaryCondition.hpp"
 
-c_vector<double,3> centre = zero_vector<double>(3);
+c_vector<double,2> centre = zero_vector<double>(2);
 double radius = 5.0; // 100 um diameter
 MAKE_PTR_ARGS(SphereGeometryBoundaryCondition<2>, p_boundary_condition, (&cell_population, centre, radius));
 simulator.AddCellPopulationBoundaryCondition(p_boundary_condition);
