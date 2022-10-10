@@ -1,4 +1,4 @@
-## Summary
+# Summary
 [TestBasicMesh.hpp](https://github.com/kwabenantim/CellUseCases/blob/main/test/basic/TestMeshBasic.hpp)
 
 | Item            | Setting |
@@ -14,7 +14,7 @@
 | Force           | Generalised linear spring |
 | Other           | Voronoi Tessellation |
 
-## C++ code
+# C++ code
 ```C++
 #include <cxxtest/TestSuite.h>
 #include "AbstractCellBasedTestSuite.hpp"
@@ -65,7 +65,7 @@ public:
 };
 ```
 
-## Python pseudocode
+# Python pseudocode
 ```Python
 
 from chaste.mesh import HoneycombMeshGenerator
@@ -79,8 +79,6 @@ from chaste.cell_based import (
     UniformCellCycleModel,
     VoronoiDataWriter
 )
-
-import petsc4py
 
 mesh_generator = HoneycombMeshGenerator(2, 2)
 mesh = mesh_generator.GetMesh()
