@@ -25,6 +25,9 @@ Create a single cell, set some properties, and initialise
 CellPtr p_cell(new Cell(p_mutation_state, p_cell_cycle_model));
 p_cell->SetCellProliferativeType(p_proliferative_type);
 p_cell->InitialiseCellCycleModel();
+
+std::vector<CellPtr> cells;
+cells.push_back(p_cell);
 ```
 
 Generate a collection of cells
@@ -44,3 +47,24 @@ Generate a mesh
 HoneycombMeshGenerator mesh_generator(2, 2);
 MutableMesh<2,2>* p_mesh = mesh_generator.GetMesh();
 ```
+
+Create a 2D cell population object to connect mesh with cells
+```c++
+#include "NodeBasedCellPopulation.hpp"
+
+NodeBasedCellPopulation<2> cell_population(mesh, cells);
+```
+
+Add output writers
+```c++
+#include "CellIdWriter.hpp"
+#include "CellLabelWriter.hpp"
+#include "CellVolumesWriter.hpp"
+
+cell_population.AddCellWriter<CellIdWriter>();
+cell_population.AddCellWriter<CellLabelWriter>();
+cell_population.AddCellWriter<CellVolumesWriter>();
+```
+
+
+
