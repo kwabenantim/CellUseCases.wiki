@@ -55,7 +55,7 @@ Create a 2D cell population object to connect mesh with cells
 NodeBasedCellPopulation<2> cell_population(mesh, cells);
 ```
 
-Add output writers
+Add output writers to the cell population
 ```c++
 #include "CellIdWriter.hpp"
 #include "CellLabelWriter.hpp"
@@ -70,6 +70,37 @@ Create an off-lattice simulation
 ```c++
 #include "OffLatticeSimulation.hpp"
 
-OffLatticeSimulation<3> simulator(cell_population);
+OffLatticeSimulation<2> simulator(cell_population);
 ```
 
+Set some simulation options
+```c++
+simulator.SetOutputDirectory("SimulationOutputDirectory");
+simulator.SetEndTime(24.0); // 48 hours
+simulator.SetDt(1.0 / 60.0); // 1 min
+simulator.SetSamplingTimestepMultiple(1); // 1 min
+```
+
+Define a boundary
+```c++
+#include "SphereGeometryBoundaryCondition.hpp"
+
+c_vector<double,3> centre = zero_vector<double>(3);
+double radius = 5.0; // 100 um diameter
+MAKE_PTR_ARGS(SphereGeometryBoundaryCondition<2>, p_boundary_condition, (&cell_population, centre, radius));
+simulator.AddCellPopulationBoundaryCondition(p_boundary_condition);
+```
+
+Add a simulation modifier
+```c++
+#include "VolumeTrackingModifier.hpp"
+
+MAKE_PTR(VolumeTrackingModifier<2>, p_modifier);
+simulator.AddSimulationModifier(p_modifier);
+```
+
+Run the simulation
+```c++
+cell_population.Update(false);
+simulator.Solve();
+```
