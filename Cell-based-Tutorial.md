@@ -6,7 +6,7 @@ Cell-centre / cell polygons
 
 
 # Example
-Make pointers to some cell properties
+Make objects for some cell properties
 ```c++
 #include "SmartPointers.hpp"
 #include "WildTypeCellMutationState.hpp"
