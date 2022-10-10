@@ -1,6 +1,7 @@
 # Overview
 ## Types of cell-based simulations
 On/off-lattice
+
 Cell-centre / cell polygons
 
 
