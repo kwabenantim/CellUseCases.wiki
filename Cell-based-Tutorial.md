@@ -86,7 +86,7 @@ simulator.SetDt(1.0 / 60.0); // 1 min
 simulator.SetSamplingTimestepMultiple(1); // 1 min
 ```
 
-Define a boundary
+Define a simulation boundary
 ```c++
 #include "SphereGeometryBoundaryCondition.hpp"
 
@@ -94,6 +94,13 @@ c_vector<double,2> centre = zero_vector<double>(2);
 double radius = 5.0; // 100 um diameter
 MAKE_PTR_ARGS(SphereGeometryBoundaryCondition<2>, p_boundary_condition, (&cell_population, centre, radius));
 simulator.AddCellPopulationBoundaryCondition(p_boundary_condition);
+```
+Add a force to the simulation
+```c++
+#include "GeneralisedLinearSpringForce.hpp"
+
+MAKE_PTR(GeneralisedLinearSpringForce<3>, p_force);
+simulator.AddForce(p_force);
 ```
 
 Add a simulation modifier
