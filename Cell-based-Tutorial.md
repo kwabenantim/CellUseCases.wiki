@@ -38,6 +38,9 @@ cells_generator.GenerateBasicRandom(cells, 4, p_transit_type);
 
 Generate a mesh
 ```c++
+#include "HoneycombMeshGenerator.hpp"
+#include "MutableMesh.hpp"
+
 HoneycombMeshGenerator mesh_generator(2, 2);
 MutableMesh<2,2>* p_mesh = mesh_generator.GetMesh();
 ```
