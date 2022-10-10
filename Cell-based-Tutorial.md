@@ -106,6 +106,5 @@ simulator.AddSimulationModifier(p_modifier);
 
 Run the simulation
 ```c++
-cell_population.Update(false);
 simulator.Solve();
 ```
