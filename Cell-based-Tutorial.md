@@ -36,16 +36,16 @@ Generate a collection of cells
 
 std::vector<CellPtr> cells;
 CellsGenerator<UniformCellCycleModel, 2> cells_generator;
-cells_generator.GenerateBasicRandom(cells, 4, p_transit_type);
+cells_generator.GenerateBasicRandom(cells, 16, p_proliferative_type);
 ```
 
-Generate a mesh
+Generate a 4x4 mesh
 ```c++
 #include "HoneycombMeshGenerator.hpp"
 #include "MutableMesh.hpp"
 
-HoneycombMeshGenerator mesh_generator(2, 2);
-MutableMesh<2,2>* p_mesh = mesh_generator.GetMesh();
+HoneycombMeshGenerator mesh_generator(4, 4);
+MutableMesh<4,4>* p_mesh = mesh_generator.GetMesh();
 ```
 
 Create a 2D cell population object to connect mesh with cells
@@ -66,5 +66,10 @@ cell_population.AddCellWriter<CellLabelWriter>();
 cell_population.AddCellWriter<CellVolumesWriter>();
 ```
 
+Create an off-lattice simulation
+```c++
+#include "OffLatticeSimulation.hpp"
 
+OffLatticeSimulation<3> simulator(cell_population);
+```
 
