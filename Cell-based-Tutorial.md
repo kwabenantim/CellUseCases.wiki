@@ -1,4 +1,8 @@
 # Overview
+## Types of cell-based simulations
+On/off-lattice
+Cell-centre / cell polygons
+
 
 # Example
 Make pointers to some cell properties
