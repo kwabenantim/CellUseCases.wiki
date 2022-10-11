@@ -7,6 +7,7 @@ Cell-centre / cell polygons
 
 # Example
 ## Creating Cells
+### Creating Individual Cells
 Make objects for some cell properties
 ```c++
 #include "SmartPointers.hpp"
@@ -36,6 +37,7 @@ std::vector<CellPtr> cells;
 cells.push_back(p_cell);
 ```
 
+### Generating Cell Collections
 Generate a collection of cells
 ```c++
 #include "CellsGenerator.hpp"
