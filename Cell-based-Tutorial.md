@@ -7,6 +7,7 @@ Cell-centre / cell polygons
 
 # Example
 ## Creating Cells
+A Cell object contains information about a cell including the type of cell, the cell's mutation state, its cell-cycle model, and other properties of the cell.
 ### Creating Individual Cells
 Make objects for some cell properties
 ```c++
@@ -48,6 +49,7 @@ cells_generator.GenerateBasicRandom(cells, 16, p_proliferative_type);
 ```
 
 ## Creating Meshes
+Meshes hold information about the spatial representation of cells.
 Generate a 4x4 mesh
 ```c++
 #include "HoneycombMeshGenerator.hpp"
@@ -58,7 +60,7 @@ MutableMesh<4,4>* p_mesh = mesh_generator.GetMesh();
 ```
 
 ## Creating Cell Populations
-Create a 2D cell population object to connect mesh with cells
+Create a 2D cell population object to connect mesh with cells. This connects each cell to its spatial representation.
 ```c++
 #include "NodeBasedCellPopulation.hpp"
 
