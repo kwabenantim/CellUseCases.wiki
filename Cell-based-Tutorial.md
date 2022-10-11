@@ -6,6 +6,7 @@ Cell-centre / cell polygons
 
 
 # Example
+## Creating Cells
 Make objects for some cell properties
 ```c++
 #include "SmartPointers.hpp"
@@ -44,6 +45,7 @@ CellsGenerator<UniformCellCycleModel, 2> cells_generator;
 cells_generator.GenerateBasicRandom(cells, 16, p_proliferative_type);
 ```
 
+## Creating Meshes
 Generate a 4x4 mesh
 ```c++
 #include "HoneycombMeshGenerator.hpp"
@@ -53,6 +55,7 @@ HoneycombMeshGenerator mesh_generator(4, 4);
 MutableMesh<4,4>* p_mesh = mesh_generator.GetMesh();
 ```
 
+## Creating Cell Populations
 Create a 2D cell population object to connect mesh with cells
 ```c++
 #include "NodeBasedCellPopulation.hpp"
@@ -71,6 +74,7 @@ cell_population.AddCellWriter<CellLabelWriter>();
 cell_population.AddCellWriter<CellVolumesWriter>();
 ```
 
+## Creating Simulations
 Create an off-lattice simulation
 ```c++
 #include "OffLatticeSimulation.hpp"
