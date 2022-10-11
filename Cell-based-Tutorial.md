@@ -50,6 +50,7 @@ cells_generator.GenerateBasicRandom(cells, 16, p_proliferative_type);
 
 ## Creating Meshes
 Meshes hold information about the spatial representation of cells.
+
 Generate a 4x4 mesh
 ```c++
 #include "HoneycombMeshGenerator.hpp"
