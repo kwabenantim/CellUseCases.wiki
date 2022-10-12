@@ -68,6 +68,7 @@ Create a 2D cell population object to connect mesh with cells. This connects eac
 NodeBasedCellPopulation<2> cell_population(mesh, cells);
 ```
 
+### Output Writers
 Add output writers to the cell population
 ```c++
 #include "CellIdWriter.hpp"
@@ -87,6 +88,7 @@ Create an off-lattice simulation
 OffLatticeSimulation<2> simulator(cell_population);
 ```
 
+### Simulation Options
 Set some simulation options
 ```c++
 simulator.SetOutputDirectory("SimulationOutputDirectory");
@@ -95,6 +97,7 @@ simulator.SetDt(1.0 / 60.0); // 1 min
 simulator.SetSamplingTimestepMultiple(1); // 1 min
 ```
 
+### Boundary Conditions
 Define a simulation boundary
 ```c++
 #include "SphereGeometryBoundaryCondition.hpp"
@@ -104,6 +107,8 @@ double radius = 5.0; // 100 um diameter
 MAKE_PTR_ARGS(SphereGeometryBoundaryCondition<2>, p_boundary_condition, (&cell_population, centre, radius));
 simulator.AddCellPopulationBoundaryCondition(p_boundary_condition);
 ```
+
+### Forces
 Add a force to the simulation
 ```c++
 #include "GeneralisedLinearSpringForce.hpp"
@@ -112,14 +117,19 @@ MAKE_PTR(GeneralisedLinearSpringForce<3>, p_force);
 simulator.AddForce(p_force);
 ```
 
-Add a simulation modifier
+### Simulation Modifiers
+Add some simulation modifiers
 ```c++
+#include "SimpleTargetAreaModifier"
 #include "VolumeTrackingModifier.hpp"
-
-MAKE_PTR(VolumeTrackingModifier<2>, p_modifier);
-simulator.AddSimulationModifier(p_modifier);
+        
+MAKE_PTR(SimpleTargetAreaModifier<2>, p_growth_modifier);
+MAKE_PTR(VolumeTrackingModifier<2>, p_volume_modifier);
+simulator.AddSimulationModifier(p_growth_modifier);
+simulator.AddSimulationModifier(p_volume_modifier);
 ```
 
+### Running the Simulation
 Run the simulation
 ```c++
 simulator.Solve();
