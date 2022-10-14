@@ -8,3 +8,4 @@
 
 * [Pathmanathan, P., Cooper, J., Fletcher, A., Mirams, G., Murray, P., Osborne, J., Pitt-Francis, J., Walter, A. and Chapman, S.J., 2009. __A computational study of discrete mechanical tissue models.__ Physical biology, 6(3), p.036001.](https://iopscience.iop.org/article/10.1088/1478-3975/6/3/036001)
 
+* [Romijn, L.B., Almet, A.A., Tan, C.W. and Osborne, J.M., 2020. Modelling the effect of subcellular mutations on the migration of cells in the colorectal crypt. BMC bioinformatics, 21(1), pp.1-16.](https://doi.org/10.1186/s12859-020-3391-3)
