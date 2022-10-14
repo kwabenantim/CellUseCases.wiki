@@ -1,0 +1,5 @@
+* [Fletcher, A.G., Osborne, J.M., Maini, P.K. and Gavaghan, D.J., 2013. Implementing vertex dynamics models of cell populations in biology within a consistent computational framework. Progress in biophysics and molecular biology, 113(2), pp.299-326.](https://doi.org/10.1016/j.pbiomolbio.2013.09.003)
+
+* [Osborne, J.M., Fletcher, A.G., Pitt-Francis, J.M., Maini, P.K. and Gavaghan, D.J., 2017. Comparing individual-based approaches to modelling the self-organization of multicellular tissues. PLoS computational biology, 13(2), p.e1005387.](https://doi.org/10.1371/journal.pcbi.1005387)
+
+* [Pathmanathan, P., Cooper, J., Fletcher, A., Mirams, G., Murray, P., Osborne, J., Pitt-Francis, J., Walter, A. and Chapman, S.J., 2009. A computational study of discrete mechanical tissue models. Physical biology, 6(3), p.036001.](https://iopscience.iop.org/article/10.1088/1478-3975/6/3/036001)
