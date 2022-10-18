@@ -83,23 +83,21 @@ from chaste.cell_based import (
 mesh_generator = HoneycombMeshGenerator(2, 2)
 mesh = mesh_generator.GetMesh()
 
-cells_generator = CellsGenerator[UniformCellCycleModel, 2]
+cells_generator = CellsGenerator[UniformCellCycleModel, 2]()
 cells = cells_generator.GenerateBasicRandom(mesh.GetNumNodes(), TransitCellProliferativeType)
 
-MeshBasedCellPopulation2D = MeshBasedCellPopulation[2]
-cell_population = MeshBasedCellPopulation2D(mesh, cells)
+cell_population = MeshBasedCellPopulation[2](mesh, cells)
 
-cell_population.AddPopulationWriter(VoronoiDataWriter)
+cell_population.AddPopulationWriter[VoronoiDataWriter]()
 
-OffLatticeSimulation2D = OffLatticeSimulation[2]
-simulator = OffLatticeSimulation2D(cell_population)
+simulator = OffLatticeSimulation[2](cell_population)
 
 simulator.SetOutputDirectory("MeshBasedMonolayer")
 simulator.SetEndTime(10.0)
 simulator.SetSamplingTimestepMultiple(12)
 
-GeneralisedLinearSpringForce2D = GeneralisedLinearSpringForce[2]
-simulator.AddForce(GeneralisedLinearSpringForce2D)
+force = GeneralisedLinearSpringForce[2]
+simulator.AddForce(force)
 
 simulator.Solve()
 
